@@ -142,7 +142,7 @@ const PORTFOLIO_DATA = {
       title: "DanaToWA — Real-Time Payment Relay",
       subtitle: "Otomatisasi Konfirmasi Pembayaran DANA ke WhatsApp",
       summary: "Aplikasi Android pendeteksi mutasi notifikasi pembayaran DANA secara otomatis yang meneruskan struk konfirmasi pesanan ke nomor WhatsApp pelanggan melalui webhook.",
-      image: "assets/img/projects/danatowa_screen.png",
+      image: "assets/img/projects/danatowa_editorial.webp",
       tags: ["Android", "Kotlin", "Webhook Relay", "WhatsApp API", "Automation"],
       highlights: [
         "Mendeteksi mutasi dan notifikasi pembayaran e-wallet DANA secara otomatis dari perangkat kasir tanpa intervensi manual.",

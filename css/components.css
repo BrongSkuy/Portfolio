@@ -76,20 +76,24 @@
 }
 
 .nav-logo {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 1px;
-  font-family: var(--font-display);
-  font-size: 1.35rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: var(--text-heading);
+  justify-content: center;
   text-decoration: none;
+  border-radius: 9px;
+  transition: transform var(--dur-fast) var(--ease), opacity var(--dur-fast) var(--ease);
 }
 
-.nav-logo .dot {
-  color: var(--accent);
-  font-family: var(--font-sans);
+.nav-logo:hover {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  display: block;
+  flex-shrink: 0;
 }
 
 .nav-links {
@@ -328,17 +332,22 @@
 }
 
 /* --------------------------------------------------------------------------
-   Clean Editorial Media Frame for Case Studies (Replaces Fake Browser Bar)
+   Clean Editorial Media Frame for Case Studies (Locked 16:10 Ratio)
    -------------------------------------------------------------------------- */
 .project-frame {
   position: relative;
-  overflow: clip;
+  width: 100%;
   aspect-ratio: 16 / 10;
+  flex: 0 0 auto;
+  min-height: 0;
+  overflow: clip;
   background: var(--bg-subtle);
   border-bottom: 1px solid var(--border);
 }
 
 .project-frame img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
