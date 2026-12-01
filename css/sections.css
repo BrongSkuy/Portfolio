@@ -7,12 +7,9 @@
    HERO SECTION
    -------------------------------------------------------------------------- */
 .hero-section {
-  padding-top: calc(var(--header-height) + 52px);
+  padding-top: calc(var(--header-height) + 60px);
   padding-bottom: var(--space-16);
-  min-block-size: 84dvh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  border-bottom: 1px solid var(--border);
 }
 
 .hero-grid {
@@ -195,48 +192,6 @@
   font-size: 0.8125rem;
   font-weight: 600;
   color: var(--text-heading);
-}
-
-/* Factual Metrics Strip (Clean Tabular Hairline Strip) */
-.stat-strip {
-  margin-top: var(--space-16);
-  padding: var(--space-6) 0;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--space-6);
-}
-
-.stat-item {
-  display: flex;
-  flex-direction: column;
-  padding-right: var(--space-4);
-  border-right: 1px solid var(--border);
-}
-
-.stat-item:last-child {
-  border-right: none;
-  padding-right: 0;
-}
-
-.stat-number {
-  font-family: var(--font-display);
-  font-size: 2.1rem;
-  font-weight: 600;
-  color: var(--text-heading);
-  line-height: 1.1;
-  margin-bottom: 4px;
-  font-variant-numeric: tabular-nums;
-}
-
-.stat-label {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 
 /* --------------------------------------------------------------------------
@@ -923,15 +878,6 @@ textarea.form-control {
     margin-top: 0;
   }
 
-  .stat-strip {
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-6);
-  }
-
-  .stat-item:nth-child(2) {
-    border-right: none;
-  }
-
   .projects-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -992,21 +938,6 @@ textarea.form-control {
     grid-template-columns: 112px 1fr;
     gap: var(--space-4);
     padding: 12px;
-  }
-
-  .stat-strip {
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-4);
-    padding: var(--space-5) 0;
-  }
-
-  .stat-item {
-    border-right: none;
-    padding: var(--space-2) 0;
-  }
-
-  .stat-number {
-    font-size: 1.65rem;
   }
 
   /* Fixed Mobile Filter Strip — Clean Single-Row Horizontal Scroll */

@@ -5,7 +5,7 @@ Tangerang, Banten | +62 858-8268-9121 | faizrabbani179@gmail.com | https://portf
 ---
 
 ## PROFESSIONAL SUMMARY
-Praktisi AI Automation dan Full-Stack Web Developer dengan rekam jejak industri membangun portal web korporat multibahasa, pipeline otomasi dokumen skala ratusan kandidat, serta sistem analitik operasional. Terbukti mengotomasi produksi 130+ CV standar internasional, 60+ sertifikat pelatihan resmi pemerintah, dan konsolidasi audit 154 kandidat luar negeri di industri P3MI & LPK internasional menggunakan Python, Playwright, OCR, dan Antigravity IDE. Memiliki ketajaman analisis data (Advanced Excel INDEX/MATCH, Pivot Table, Funnel Analytics) dengan latar belakang tingkat akhir S1 Teknik Informatika (IPK 3.70/4.00).
+Praktisi AI Automation & Full-Stack Web Developer yang berfokus membantu perusahaan memangkas pekerjaan manual dan mempercepat operasional melalui sistem digital yang terukur. Menggabungkan keahlian otomasi dokumen & data (Python, Playwright, OCR, Advanced Excel), pengembangan web modern (Next.js, React, Express, PostgreSQL), analitik performa bisnis, serta produksi konten visual/video berbasis AI yang melewati audit kualitas profesional. Mahasiswa tingkat akhir S1 Teknik Informatika (IPK 3.70/4.00) yang adaptif, teliti terhadap standar data, dan siap memberi kontribusi lintas fungsi sejak hari pertama.
 
 ---
 

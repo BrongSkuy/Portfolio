@@ -1,12 +1,12 @@
 # Portofolio Resmi — Muhammad Faiz Rabbani
 
-> **AI Prompt Engineer · Python & AI Automation Specialist · Full-Stack Web Developer**  
-> Mahasiswa tingkat akhir Teknik Informatika (Universitas Pamulang — IPK 3.7) dengan pengalaman industri membangun portal web korporat multibahasa, otomasi dokumen skala ratusan kandidat, dan analitik operasional.
+> **AI & Python Automation Specialist · Full-Stack Web Developer · Data Operations**  
+> Mahasiswa tingkat akhir S1 Teknik Informatika (Universitas Pamulang — IPK 3.70) yang membantu perusahaan mempercepat operasional melalui otomasi Python/AI, pengembangan aplikasi web full-stack, analitik data bisnis, serta produksi media digital berbasis AI.
 
 ---
 
 ## 🌟 Tinjauan Singkat
-Website portofolio ini menampilkan **17+ proyek nyata** (sistem otomasi industri P3MI & LPK internasional, produksi video AI Google Flow, desain & audit flyer rekrutmen ChatGPT, platform full-stack Next.js/Express, analitik data bisnis, IoT, hingga NLP), sertifikasi nasional, serta CV resmi terbaru (format **ATS** & **Visual A4**). Mengusung estetika desain minimalis, hangat, dan terstruktur bergaya editorial **Claude AI**.
+Website portofolio ini menampilkan profil kompetensi, **17+ studi kasus nyata** (otomasi dokumen & data, aplikasi web full-stack Next.js/Express, analitik bisnis, produksi video AI Google Flow, desain & audit flyer ChatGPT, IoT, hingga NLP), sertifikasi nasional, serta CV resmi terbaru (format **ATS** & **Visual A4**). Mengusung estetika desain minimalis, hangat, dan terstruktur bergaya editorial **Claude AI**.
 
 ## 🛠️ Tech Stack & Ekosistem
 - **AI, Generative Media & Document Automation:** Python (`Playwright Chromium`, `python-docx`, `python-pptx`, `openpyxl`), OCR Extraction Pipeline, Google Flow (Veo AI Video), ChatGPT Image Generation & Professional Visual Audit, FFmpeg Media Pipeline, Antigravity IDE.
