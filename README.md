@@ -1,7 +1,7 @@
 # Portofolio Resmi — Muhammad Faiz Rabbani
 
-> **AI & Python Automation Specialist · Full-Stack Web Developer · Data Operations**  
-> Mahasiswa tingkat akhir S1 Teknik Informatika (Universitas Pamulang — IPK 3.70) yang membantu perusahaan mempercepat operasional melalui otomasi Python/AI, pengembangan aplikasi web full-stack, analitik data bisnis, serta produksi media digital berbasis AI.
+> **AI & Python Automation Specialist · Full-Stack Web Engineer · Data & AI Media**  
+> Eksekutor teknis lintas fungsi (S1 Teknik Informatika UNPAM — IPK 3.70) untuk otomasi sistem Python/AI, pengembangan aplikasi web full-stack, analitik data bisnis, serta produksi media digital AI berstandar produksi.
 
 ---
 

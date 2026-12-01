@@ -119,6 +119,12 @@ function initProjects() {
         : hasGallery
           ? `Lihat ${project.gallery.length} Flyer &amp; Audit QC`
           : 'Baca Studi Kasus';
+      const statusBadgeHtml = project.statusBadge
+        ? `<span class="project-status-pill${project.statusBadge === 'LIVE PRODUCTION' ? ' is-live' : ''}">${project.statusBadge}</span>`
+        : '';
+      const impactHtml = project.impact
+        ? `<div class="project-impact-strip">${project.impact}</div>`
+        : '';
 
       card.innerHTML = `
         <div class="project-frame">
@@ -127,9 +133,10 @@ function initProjects() {
         <div class="project-info">
           <div class="project-eyebrow-row">
             <span class="project-context">${project.context || 'STUDI KASUS'}</span>
-            ${hasPublicUrl ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="project-live-inline">${cleanDomain} ↗</a>` : ''}
+            ${hasPublicUrl ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="project-live-inline">${cleanDomain} ↗</a>` : statusBadgeHtml}
           </div>
           <h3 class="project-title">${project.title}</h3>
+          ${impactHtml}
           <p class="project-summary">${project.summary}</p>
           <div class="project-stack-line">${stackPreview}</div>
           <div class="project-actions">
@@ -266,13 +273,16 @@ function openProjectModal(projectId) {
   const hasPublicUrl = project.liveUrl && /^https:\/\//i.test(project.liveUrl);
   const liveLabel = project.liveUrlLabel || 'Kunjungi Situs Resmi';
   const cleanUrl = hasPublicUrl ? project.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '') : '';
-  const liveActionHtml = hasPublicUrl ? `
-    <div style="margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end;">
-      <a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-        ${liveLabel} (${cleanUrl}) ↗
+  const waDiscussText = `Halo Muhammad Faiz Rabbani, saya baru meninjau studi kasus "${project.title}" di portofolio Anda dan tertarik mendiskusikan kebutuhan sistem serupa atau peluang bergabung di tim kami.`;
+  const waDiscussUrl = `https://wa.me/6285882689121?text=${encodeURIComponent(waDiscussText)}`;
+  const liveActionHtml = `
+    <div class="modal-footer-actions">
+      <a href="${waDiscussUrl}" target="_blank" rel="noopener noreferrer" class="btn ${hasPublicUrl ? 'btn-secondary' : 'btn-primary'}">
+        Diskusikan Kebutuhan Serupa ↗
       </a>
+      ${hasPublicUrl ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">${liveLabel} (${cleanUrl}) ↗</a>` : ''}
     </div>
-  ` : '';
+  `;
 
   const hasVideos = Array.isArray(project.videos) && project.videos.length > 0;
   const hasGallery = Array.isArray(project.gallery) && project.gallery.length > 0;
@@ -467,6 +477,20 @@ function showToast(message) {
 function initContactForm() {
   const form = document.getElementById('contactForm');
   if (!form) return;
+
+  const messageInput = document.getElementById('senderMessage');
+  const intentChips = form.querySelectorAll('.intent-chip');
+
+  intentChips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      intentChips.forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      if (messageInput) {
+        messageInput.value = chip.getAttribute('data-intent') || '';
+        messageInput.focus();
+      }
+    });
+  });
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();

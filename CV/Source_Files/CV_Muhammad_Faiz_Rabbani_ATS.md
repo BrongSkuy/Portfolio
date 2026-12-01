@@ -5,14 +5,14 @@ Tangerang, Banten | +62 858-8268-9121 | faizrabbani179@gmail.com | https://portf
 ---
 
 ## PROFESSIONAL SUMMARY
-Praktisi AI Automation & Full-Stack Web Developer yang berfokus membantu perusahaan memangkas pekerjaan manual dan mempercepat operasional melalui sistem digital yang terukur. Menggabungkan keahlian otomasi dokumen & data (Python, Playwright, OCR, Advanced Excel), pengembangan web modern (Next.js, React, Express, PostgreSQL), analitik performa bisnis, serta produksi konten visual/video berbasis AI yang melewati audit kualitas profesional. Mahasiswa tingkat akhir S1 Teknik Informatika (IPK 3.70/4.00) yang adaptif, teliti terhadap standar data, dan siap memberi kontribusi lintas fungsi sejak hari pertama.
+AI Automation Specialist & Full-Stack Web Developer yang mengeksekusi sistem digital lintas fungsi untuk memangkas pekerjaan manual dan mempercepat operasional bisnis secara terukur. Menguasai otomasi dokumen & data (Python, Playwright, OCR, Advanced Excel), pengembangan web produksi (Next.js, React, Express, PostgreSQL), analitik performa bisnis, serta produksi konten visual/video berbasis AI (Google Flow & ChatGPT) dengan standar audit kualitas ketat. Didukung latar S1 Teknik Informatika tingkat akhir (IPK 3.70/4.00) dengan eksekusi cepat, teliti terhadap privasi data, dan siap menghasilkan dampak sejak hari pertama.
 
 ---
 
 ## PROFESSIONAL EXPERIENCE
 
 **IT, AI Automation & Digital Marketing Staff**  
-*PT Dwi Tunggal Jaya Abadi & LPK Delta Abadi Internasional — BSD City, Tangerang Selatan* | Juli – November 2026 (4 Bulan)
+*PT Dwi Tunggal Jaya Abadi & LPK Delta Abadi Internasional — BSD City, Tangerang Selatan* | Juli – November 2026
 - Merancang, mengembangkan, dan mengelola portal web korporat resmi 3 bahasa (Indonesia, Inggris, Jepang) `dwideltainternational.com` (10+ halaman, SEO Schema.org) beserta 25+ skrip Python sinkronisasi & optimasi 164 aset media Google Drive.
 - Membangun pipeline otomasi Python, Playwright Chromium, dan ekstraksi OCR untuk menstandarisasi 130+ CV penempatan kerja luar negeri (89 batch Dubai/Wikrama, 36 paket Jepang, Turki, dan Kuwait) ke format PDF A4, DOCX, dan Excel dalam hitungan menit.
 - Merancang sistem audit kelengkapan 6 dokumen legalitas dan sinkronisasi multi-channel (Google Drive, Google Forms, & Portal Kerja Turki) untuk 154 kandidat perhotelan (termasuk 15 kandidat terpilih Kempinski Hotel) dalam Master Workbook Excel reaktif 9+ tab.
