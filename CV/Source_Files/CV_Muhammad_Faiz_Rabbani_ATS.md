@@ -17,7 +17,7 @@ Praktisi AI Automation dan Full-Stack Web Developer dengan rekam jejak industri 
 - Membangun pipeline otomasi Python, Playwright Chromium, dan ekstraksi OCR untuk menstandarisasi 130+ CV penempatan kerja luar negeri (89 batch Dubai/Wikrama, 36 paket Jepang, Turki, dan Kuwait) ke format PDF A4, DOCX, dan Excel dalam hitungan menit.
 - Merancang sistem audit kelengkapan 6 dokumen legalitas dan sinkronisasi multi-channel (Google Drive, Google Forms, & Portal Kerja Turki) untuk 154 kandidat perhotelan (termasuk 15 kandidat terpilih Kempinski Hotel) dalam Master Workbook Excel reaktif 9+ tab.
 - Mengembangkan generator otomatis 60+ sertifikat Pelatihan Berbasis Kompetensi (PBK) Disnaker Kota Tangerang Selatan 2026, aplikasi cetak ID Card bilingual Katakana N4 (300 DPI), serta renderer poster lowongan otomatis dari database Excel (47 posisi / 2.684 kuota kerja).
-- Menyusun analitik eksekutif conversion funnel rekrutmen PMI (61 inbound leads, SLIK OJK, 26 siswa kelas bahasa, hingga kontrak kerja resmi Kuwait) serta pelaporan performa 17 sesi kampanye Live TikTok (86.602+ likes).
+- Memproduksi 40+ video iklan rekrutmen multi-adegan & animasi pelatihan berbasis AI (Google Flow/Veo) serta menyusun analitik eksekutif conversion funnel PMI (61 inbound leads, SLIK OJK, 26 siswa aktif, kontrak Kuwait) dan 17 sesi Live TikTok (86.602+ likes).
 
 ---
 
@@ -49,7 +49,7 @@ Praktisi AI Automation dan Full-Stack Web Developer dengan rekam jejak industri 
 ---
 
 ## TECHNICAL SKILLS & LEADERSHIP
-- **AI & Document Automation:** Python Automation (`Playwright Chromium`, `python-docx`, `python-pptx`, `openpyxl`), OCR Extraction Pipeline, FFmpeg Media Processing, AI Prompt Engineering, Vibe Coding (Antigravity IDE).
+- **AI & Document Automation:** Python Automation (`Playwright Chromium`, `python-docx`, `python-pptx`, `openpyxl`), OCR Extraction Pipeline, Google Flow (Veo AI Video), FFmpeg Media Processing, AI Prompt Engineering, Vibe Coding (Antigravity IDE).
 - **Full-Stack Web Engineering:** Next.js 16, React 19, TypeScript, Express 5 / Node.js, Prisma ORM, PostgreSQL, PHP (MVC & Native), HTML5, CSS3, Tailwind CSS v4, Multilingual `i18n` (ID/EN/JA), SEO JSON-LD, Docker, Git/GitHub.
 - **Data Analytics & Operations:** Advanced Microsoft Excel (`INDEX/MATCH`, `VLOOKUP`, Pivot Table, Reactive KPI Dashboards), Recruitment Funnel & Retention Analytics, Scikit-Learn NLP, Verifikasi Dokumen Legalitas.
 - **Languages & Leadership:** Bahasa Indonesia (Native), English (Intermediate — TOEFL Certified), Arabic (Basic) · **Ketua Organisasi Kepemudaan Klaster** (2024).

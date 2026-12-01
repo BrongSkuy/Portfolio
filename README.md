@@ -6,27 +6,28 @@
 ---
 
 ## 🌟 Tinjauan Singkat
-Website portofolio ini menampilkan **15+ proyek nyata** (sistem otomasi industri P3MI & LPK internasional, platform full-stack Next.js/Express, analitik data bisnis, IoT, hingga NLP), sertifikasi nasional, serta CV resmi terbaru (format **ATS** & **Visual A4**). Mengusung estetika desain minimalis, hangat, dan terstruktur bergaya editorial **Claude AI**.
+Website portofolio ini menampilkan **16+ proyek nyata** (sistem otomasi industri P3MI & LPK internasional, produksi video AI berbasis Google Flow, platform full-stack Next.js/Express, analitik data bisnis, IoT, hingga NLP), sertifikasi nasional, serta CV resmi terbaru (format **ATS** & **Visual A4**). Mengusung estetika desain minimalis, hangat, dan terstruktur bergaya editorial **Claude AI**.
 
 ## 🛠️ Tech Stack & Ekosistem
-- **AI & Document Automation:** Python (`Playwright Chromium`, `python-docx`, `python-pptx`, `openpyxl`), OCR Extraction Pipeline, FFmpeg Media Pipeline, Antigravity IDE Vibe Coding.
+- **AI, Generative Media & Document Automation:** Python (`Playwright Chromium`, `python-docx`, `python-pptx`, `openpyxl`), OCR Extraction Pipeline, Google Flow (Veo AI Video), FFmpeg Media & Audio Pipeline, Antigravity IDE Vibe Coding.
 - **Full-Stack & Web Architecture:** Next.js 16, React 19, TypeScript, Express 5, Prisma ORM, Neon PostgreSQL, Multilingual `i18n` (ID/EN/JA), Semantic HTML5 & Custom CSS3 Design Tokens.
 - **Data & Business Intelligence:** Advanced Excel (`INDEX/MATCH`, Chained `VLOOKUP`, Reactive KPI Workbooks), Recruitment Funnel & Retention Analytics, Scikit-Learn NLP.
 - **Documents & Export Engine:** Puppeteer (A4 Exact PDF & High-Res WebP/JPG Render), ATS-Optimized HTML/CSS.
 
 ## 📁 Struktur Repositori
 ```text
-├── index.html              # Halaman utama portofolio (15 Proyek & Timeline Terbaru)
+├── index.html              # Halaman utama portofolio (16 Proyek & Timeline Terbaru)
 ├── css/
 │   ├── tokens.css          # Design tokens (warna Warm Stone & Terracotta, tipografi)
 │   ├── base.css            # Reset & styling dasar
-│   ├── components.css      # Komponen tombol, kartu, browser frame, modal, navigasi
+│   ├── components.css      # Komponen tombol, kartu, browser frame, modal video, navigasi
 │   └── sections.css        # Tata letak setiap section & responsivitas
 ├── js/
-│   ├── projects-data.js    # Data terstruktur 15 proyek & sertifikasi resmi
-│   └── app.js              # Logika interaksi, filter kategori, modal detail, & counter
+│   ├── projects-data.js    # Data terstruktur 16 proyek & sertifikasi resmi
+│   └── app.js              # Logika interaksi, filter kategori, modal detail/video, & counter
 ├── assets/
 │   ├── img/                # Foto profil & preview proyek WebP/PNG (bebas data sensitif)
+│   ├── video/              # Cuplikan video AI Google Flow terkompresi H.264 siap putar
 │   └── docs/               # Dokumen CV siap unduh (ATS & Visual PDF) dan sertifikat
 └── CV/                     # Source files HTML/CSS/MD & skrip generator Puppeteer CV A4
 ```

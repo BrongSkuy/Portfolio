@@ -112,6 +112,8 @@ function initProjects() {
       const stackPreview = project.tags.slice(0, 4).join(' · ');
       const hasPublicUrl = project.liveUrl && /^https:\/\//i.test(project.liveUrl);
       const cleanDomain = hasPublicUrl ? project.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '') : '';
+      const hasVideos = Array.isArray(project.videos) && project.videos.length > 0;
+      const detailBtnLabel = hasVideos ? `Putar ${project.videos.length} Video &amp; Studi Kasus` : 'Baca Studi Kasus';
 
       card.innerHTML = `
         <div class="project-frame">
@@ -127,7 +129,7 @@ function initProjects() {
           <div class="project-stack-line">${stackPreview}</div>
           <div class="project-actions">
             <button type="button" class="btn-detail" data-project-id="${project.id}">
-              Baca Studi Kasus
+              ${detailBtnLabel}
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
             </button>
           </div>
@@ -223,6 +225,9 @@ function initModal() {
   if (!modal || !closeBtn) return;
 
   function closeModal() {
+    modal.querySelectorAll('video').forEach(v => {
+      v.pause();
+    });
     modal.classList.remove('open');
     document.body.style.overflow = '';
   }
@@ -264,10 +269,46 @@ function openProjectModal(projectId) {
     </div>
   ` : '';
 
-  body.innerHTML = `
+  const hasVideos = Array.isArray(project.videos) && project.videos.length > 0;
+  let mediaHtml = `
     <div style="margin-bottom: var(--space-6);">
       <img src="${project.image}" alt="${project.title}" style="width: 100%; max-height: 390px; object-fit: cover; border-radius: var(--radius-sm); border: 1px solid var(--border);">
     </div>
+  `;
+
+  if (hasVideos) {
+    const first = project.videos[0];
+    const tabsHtml = project.videos.map((v, idx) => `
+      <button type="button" class="modal-video-tab${idx === 0 ? ' active' : ''}" data-video-index="${idx}">
+        <img src="${v.poster}" alt="${v.title}" class="modal-video-thumb">
+        <span class="modal-video-tab-text">
+          <strong>0${idx + 1} · ${v.title}</strong>
+          <small>${v.meta}</small>
+        </span>
+      </button>
+    `).join('');
+
+    mediaHtml = `
+      <div class="modal-video-showcase" style="margin-bottom: var(--space-6);">
+        <div class="modal-video-stage">
+          <video id="modalVideoPlayer" class="modal-video-player ${first.orientation === 'portrait' ? 'is-portrait' : 'is-landscape'}" controls playsinline preload="metadata" poster="${first.poster}">
+            <source src="${first.src}" type="video/mp4">
+            Browser Anda tidak mendukung pemutar video HTML5.
+          </video>
+        </div>
+        <div class="modal-video-caption">
+          <strong id="modalVideoTitle">${first.title}</strong>
+          <span id="modalVideoMeta">${first.meta}</span>
+        </div>
+        <div class="modal-video-tabs" role="tablist" aria-label="Pilih Cuplikan Video">
+          ${tabsHtml}
+        </div>
+      </div>
+    `;
+  }
+
+  body.innerHTML = `
+    ${mediaHtml}
     <div style="margin-bottom: var(--space-5);">
       <h4 style="font-size: 0.95rem; color: var(--text-heading); font-family: var(--font-sans); font-weight: 600; margin-bottom: 6px;">Konteks &amp; Ringkasan Sistem</h4>
       <p style="color: var(--text-muted); font-size: 0.925rem; line-height: 1.7;">${project.summary}</p>
@@ -290,6 +331,35 @@ function openProjectModal(projectId) {
     </div>
     ${liveActionHtml}
   `;
+
+  if (hasVideos) {
+    const player = document.getElementById('modalVideoPlayer');
+    const captionTitle = document.getElementById('modalVideoTitle');
+    const captionMeta = document.getElementById('modalVideoMeta');
+    const tabButtons = body.querySelectorAll('.modal-video-tab');
+
+    tabButtons.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const idx = Number(tab.getAttribute('data-video-index'));
+        const selected = project.videos[idx];
+        if (!selected || !player) return;
+
+        tabButtons.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        player.pause();
+        player.classList.toggle('is-portrait', selected.orientation === 'portrait');
+        player.classList.toggle('is-landscape', selected.orientation !== 'portrait');
+        player.setAttribute('poster', selected.poster);
+        player.innerHTML = `<source src="${selected.src}" type="video/mp4">`;
+        player.load();
+        player.play().catch(() => {});
+
+        if (captionTitle) captionTitle.textContent = selected.title;
+        if (captionMeta) captionMeta.textContent = selected.meta;
+      });
+    });
+  }
 
   modal.classList.add('open');
   document.body.style.overflow = 'hidden';

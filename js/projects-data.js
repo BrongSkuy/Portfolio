@@ -88,6 +88,52 @@ const PORTFOLIO_DATA = {
       architecture: "Master Excel & CSV Datasets -> Python Typography & Template Engine (python-pptx / Headless Browser) -> High-Res 1080x1920 Social Posters & 300 DPI A4 Print-Ready PDFs."
     },
     {
+      id: "google-flow-video-studio",
+      category: "ai",
+      context: "GENERATIVE AI VIDEO · GOOGLE FLOW",
+      title: "AI Video Production & Recruitment Ad Studio",
+      subtitle: "PT Dwi Tunggal Jaya Abadi & LPK Delta Abadi Internasional",
+      summary: "Produksi 40+ aset video iklan rekrutmen multi-adegan, animasi foto pelatihan (Image-to-Video), dan bumper logo korporat menggunakan Google Flow (Veo), storyboard prompt engineering 3 adegan, serta post-production FFmpeg & VoiceCleaner.",
+      image: "assets/img/projects/google_flow_video_studio.webp",
+      tags: ["Google Flow (Veo)", "AI Video Prompting", "Image-to-Video", "3-Scene Storyboard", "Audio Voice Cleaning", "FFmpeg"],
+      highlights: [
+        "Memproduksi 4 kampanye video iklan rekrutmen luar negeri multi-adegan (Arabic Restaurant & Café, Japanese Restaurant, Bakery Kuwait, dan Coffee Barista) dengan arsitektur prompt 3×10 detik lengkap dengan voiceover dan musik latar.",
+        "Mengubah dokumentasi foto statis pelatihan Pastry, keberangkatan kandidat, serta identitas logo korporat menjadi video animasi realistis (Image-to-Video & Brand Motion) menggunakan Google Flow.",
+        "Mengelola alur pasca-produksi secara end-to-end meliputi kompilasi multi-klip (Video Project 4–7), pembersihan noise audio lapangan (VoiceCleaner), hingga transcoding H.264 siap tayang lintas media sosial & website."
+      ],
+      architecture: "Brief & Reference Photos -> 3-Scene Storyboard Prompting (Gemini) -> Google Flow / Veo Generation (Text & Image-to-Video) -> VoiceCleaner & Multi-Clip Edit -> FFmpeg H.264 Social & Web Delivery.",
+      videos: [
+        {
+          title: "Bakery & Café Kuwait — Cinematic Ad",
+          meta: "9:16 Vertical Reels · 00:36 · 3-Scene Google Flow + VO",
+          src: "assets/video/flow_bakery_recruitment.mp4",
+          poster: "assets/video/poster_bakery.webp",
+          orientation: "portrait"
+        },
+        {
+          title: "Japanese Restaurant & Café — Multi-Scene Ad",
+          meta: "9:16 Vertical Reels · 00:47 · Cook Helper & Service Campaign",
+          src: "assets/video/flow_japanese_resto_ad.mp4",
+          poster: "assets/video/poster_japanese.webp",
+          orientation: "portrait"
+        },
+        {
+          title: "Pelatihan Pastry — Image-to-Video",
+          meta: "16:9 Landscape · 00:08 · Photo-to-Video + Backsound",
+          src: "assets/video/flow_pastry_image_to_video.mp4",
+          poster: "assets/video/poster_pastry.webp",
+          orientation: "landscape"
+        },
+        {
+          title: "Brand Logo Intro & Closing Motion",
+          meta: "16:9 Landscape · 00:08 · Corporate Identity Bumper",
+          src: "assets/video/flow_logo_brand_motion.mp4",
+          poster: "assets/video/poster_logo.webp",
+          orientation: "landscape"
+        }
+      ]
+    },
+    {
       id: "cpmi-funnel-analytics",
       category: "ai",
       context: "EXECUTIVE BI & ANALYTICS · 2026",
