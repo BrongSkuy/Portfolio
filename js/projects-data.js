@@ -72,22 +72,6 @@ const PORTFOLIO_DATA = {
       architecture: "Next.js 16 (App Router) + Tailwind CSS v4 -> Express 5 API Service + JWT Auth -> Prisma ORM -> PostgreSQL / Cloud Storage."
     },
     {
-      id: "cert-id-poster-engine",
-      category: "ai",
-      context: "LPK DELTA ABADI & DISNAKER · 2026",
-      title: "PBK Certificate, Katakana ID & Job Poster Suite",
-      subtitle: "LPK Delta Abadi Internasional & Disnaker Tangsel",
-      summary: "Suite produksi dokumen pelatihan resmi dan publikasi rekrutmen berbasis Python: generator 60+ sertifikat PBK Disnaker Tangerang Selatan, aplikasi ID Card Katakana N4 (300 DPI), dan renderer poster lowongan.",
-      image: "assets/img/projects/cert_poster_suite.webp",
-      tags: ["Python", "python-pptx", "HTML-to-PNG", "Print 300 DPI", "Katakana N4"],
-      highlights: [
-        "Mengotomasi pembuatan 60+ sertifikat resmi Pelatihan Berbasis Kompetensi (PBK) Disnaker Kota Tangerang Selatan 2026 bidang Housekeeping dan Waiter/Waitress dari database Excel ke PPTX & PDF siap cetak.",
-        "Membangun aplikasi web interaktif dan batch generator Python untuk pencetakan ID Card vertikal bilingual (Indonesia–Katakana Jepang Level N4) beresolusi 300 DPI dalam tata letak HVS A4 (ukuran B2 & B3).",
-        "Mengembangkan skrip parser Excel-ke-HTML/PNG (1080x1920 High-Res) yang merender otomatis poster master 47 posisi aktif dan 2.684 kuota kerja internasional di Kuwait, Jepang, serta Turki."
-      ],
-      architecture: "Master Excel & CSV Datasets -> Python Typography & Template Engine (python-pptx / Headless Browser) -> High-Res 1080x1920 Social Posters & 300 DPI A4 Print-Ready PDFs."
-    },
-    {
       id: "google-flow-video-studio",
       category: "ai",
       context: "GENERATIVE AI VIDEO · GOOGLE FLOW",
@@ -132,6 +116,76 @@ const PORTFOLIO_DATA = {
           orientation: "landscape"
         }
       ]
+    },
+    {
+      id: "chatgpt-flyer-audit-studio",
+      category: "ai",
+      context: "GENERATIVE DESIGN & VISUAL QC · 50+ FLYER",
+      title: "AI Recruitment Flyer & Professional Visual Audit",
+      subtitle: "PT Dwi Tunggal Jaya Abadi — Kampanye 6+ Negara Tujuan",
+      summary: "Produksi 50+ flyer rekrutmen internasional siap publikasi menggunakan ChatGPT Image Generation yang melewati standar Audit Flyer Profesional 5-titik (anti-typo AI, akurasi gaji & persyaratan, konsistensi dual-logo, hierarki baca mobile, serta validasi CTA resmi).",
+      image: "assets/img/projects/chatgpt_flyer_audit_studio.webp",
+      tags: ["ChatGPT Image Gen", "Visual Design Prompting", "Professional Flyer Audit", "Brand QC", "Recruitment Marketing", "WebP Optimization"],
+      highlights: [
+        "Merancang dan memproduksi 50+ flyer rekrutmen lintas sektor & negara (Jerman, Kuwait, Turki, Jepang, hingga Eropa) dengan gaya visual khusus industri: Hospitality, Medis, F&B, Teknik Mekanik, hingga Pastry.",
+        "Menerapkan SOP Audit Flyer Profesional 5-titik pada setiap keluaran AI: eliminasi artefak/typo teks, validasi kejernihan dual-logo PT & LPK, verifikasi angka gaji (KWD/TL/EUR) & syarat legalitas, serta keseragaman kontak WhatsApp/Instagram resmi.",
+        "Menyesuaikan rasio & keterbacaan tipografi untuk distribusi cepat di WhatsApp Broadcast, Instagram Feed/Story, dan portal korporat dwideltainternational.com dalam format WebP beresolusi tinggi."
+      ],
+      architecture: "Job Spec Brief & Salary Sheet -> Structured Visual Prompting (ChatGPT Image Gen) -> 5-Point Professional Flyer Audit (Typography, Logo, Facts, Hierarchy, CTA) -> Revision Pass -> High-Res WebP Distribution.",
+      gallery: [
+        {
+          title: "Perhotelan Turki — 36.000 Lira/Bulan",
+          meta: "Turki · Hospitality · Housekeeping, Waiter & Receptionist",
+          auditNote: "Lolos QC: dual-logo tajam, konversi kurs & rincian fasilitas gratis terstruktur rapi, nol typo teks Indonesia.",
+          src: "assets/img/flyers/flyer_turki_hotel.webp"
+        },
+        {
+          title: "Mechanical Assembly Specialist — Jerman",
+          meta: "Jerman · Skilled Worker Visa §18a · Montagefachkraft",
+          auditNote: "Lolos QC: infografis padat 3-blok (Usia, Anerkennung, 8 Dokumen Visa) terbaca jelas dengan aksen visual Jerman.",
+          src: "assets/img/flyers/flyer_jerman_mechanical.webp"
+        },
+        {
+          title: "Registered Nurses — Kuwait (550 KWD)",
+          meta: "Kuwait · Medis · S1 Keperawatan & STR Aktif",
+          auditNote: "Lolos QC: hierarki judul & badge gaji 550 KWD kontras tinggi, persyaratan STR & bahasa Inggris akurat.",
+          src: "assets/img/flyers/flyer_kuwait_nurse.webp"
+        },
+        {
+          title: "Japanese Restaurant & Café — Kuwait & Turki",
+          meta: "Kuwait & Turki · F&B · Cook, Cook Helper & Service",
+          auditNote: "Lolos QC: tabel perbandingan gaji lintas mata uang (KWD & TL) presisi dengan nuansa tipografi Jepang konsisten.",
+          src: "assets/img/flyers/flyer_japanese_resto.webp"
+        },
+        {
+          title: "Female Barista — Kuwait (160 KD/Bulan)",
+          meta: "Kuwait · Coffee Specialty · SMA/SMK & Active English",
+          auditNote: "Lolos QC: tata letak clean mobile-first, highlight gaji + strip ikon kualifikasi bawah & CTA WA Only valid.",
+          src: "assets/img/flyers/flyer_kuwait_barista.webp"
+        },
+        {
+          title: "Pastry Chef — International Hospitality",
+          meta: "Hospitality · Culinary · Min. 1 Tahun Pengalaman",
+          auditNote: "Lolos QC: palet editorial hangat harmonis, checklist kualifikasi rapi, alamat BSD & media sosial terverifikasi.",
+          src: "assets/img/flyers/flyer_pastry_chef.webp"
+        }
+      ]
+    },
+    {
+      id: "cert-id-poster-engine",
+      category: "ai",
+      context: "LPK DELTA ABADI & DISNAKER · 2026",
+      title: "PBK Certificate, Katakana ID & Job Poster Suite",
+      subtitle: "LPK Delta Abadi Internasional & Disnaker Tangsel",
+      summary: "Suite produksi dokumen pelatihan resmi dan publikasi rekrutmen berbasis Python: generator 60+ sertifikat PBK Disnaker Tangerang Selatan, aplikasi ID Card Katakana N4 (300 DPI), dan renderer poster lowongan.",
+      image: "assets/img/projects/cert_poster_suite.webp",
+      tags: ["Python", "python-pptx", "HTML-to-PNG", "Print 300 DPI", "Katakana N4"],
+      highlights: [
+        "Mengotomasi pembuatan 60+ sertifikat resmi Pelatihan Berbasis Kompetensi (PBK) Disnaker Kota Tangerang Selatan 2026 bidang Housekeeping dan Waiter/Waitress dari database Excel ke PPTX & PDF siap cetak.",
+        "Membangun aplikasi web interaktif dan batch generator Python untuk pencetakan ID Card vertikal bilingual (Indonesia–Katakana Jepang Level N4) beresolusi 300 DPI dalam tata letak HVS A4 (ukuran B2 & B3).",
+        "Mengembangkan skrip parser Excel-ke-HTML/PNG (1080x1920 High-Res) yang merender otomatis poster master 47 posisi aktif dan 2.684 kuota kerja internasional di Kuwait, Jepang, serta Turki."
+      ],
+      architecture: "Master Excel & CSV Datasets -> Python Typography & Template Engine (python-pptx / Headless Browser) -> High-Res 1080x1920 Social Posters & 300 DPI A4 Print-Ready PDFs."
     },
     {
       id: "cpmi-funnel-analytics",

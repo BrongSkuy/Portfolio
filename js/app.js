@@ -113,7 +113,12 @@ function initProjects() {
       const hasPublicUrl = project.liveUrl && /^https:\/\//i.test(project.liveUrl);
       const cleanDomain = hasPublicUrl ? project.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '') : '';
       const hasVideos = Array.isArray(project.videos) && project.videos.length > 0;
-      const detailBtnLabel = hasVideos ? `Putar ${project.videos.length} Video &amp; Studi Kasus` : 'Baca Studi Kasus';
+      const hasGallery = Array.isArray(project.gallery) && project.gallery.length > 0;
+      const detailBtnLabel = hasVideos
+        ? `Putar ${project.videos.length} Video &amp; Studi Kasus`
+        : hasGallery
+          ? `Lihat ${project.gallery.length} Flyer &amp; Audit QC`
+          : 'Baca Studi Kasus';
 
       card.innerHTML = `
         <div class="project-frame">
@@ -270,6 +275,7 @@ function openProjectModal(projectId) {
   ` : '';
 
   const hasVideos = Array.isArray(project.videos) && project.videos.length > 0;
+  const hasGallery = Array.isArray(project.gallery) && project.gallery.length > 0;
   let mediaHtml = `
     <div style="margin-bottom: var(--space-6);">
       <img src="${project.image}" alt="${project.title}" style="width: 100%; max-height: 390px; object-fit: cover; border-radius: var(--radius-sm); border: 1px solid var(--border);">
@@ -302,6 +308,36 @@ function openProjectModal(projectId) {
         </div>
         <div class="modal-video-tabs" role="tablist" aria-label="Pilih Cuplikan Video">
           ${tabsHtml}
+        </div>
+      </div>
+    `;
+  } else if (hasGallery) {
+    const first = project.gallery[0];
+    const thumbsHtml = project.gallery.map((item, idx) => `
+      <button type="button" class="modal-gallery-thumb-btn${idx === 0 ? ' active' : ''}" data-gallery-index="${idx}">
+        <img src="${item.src}" alt="${item.title}" loading="lazy">
+        <span>0${idx + 1} · ${item.title}</span>
+      </button>
+    `).join('');
+
+    mediaHtml = `
+      <div class="modal-gallery-showcase" style="margin-bottom: var(--space-6);">
+        <div class="modal-gallery-stage">
+          <img id="modalGalleryImage" src="${first.src}" alt="${first.title}" class="modal-gallery-img">
+          <a id="modalGalleryFullLink" href="${first.src}" target="_blank" rel="noopener noreferrer" class="modal-gallery-zoom-btn">
+            Buka Resolusi Penuh ↗
+          </a>
+        </div>
+        <div class="modal-video-caption">
+          <strong id="modalGalleryTitle">${first.title}</strong>
+          <span id="modalGalleryMeta">${first.meta}</span>
+        </div>
+        <div class="modal-gallery-audit-bar">
+          <span class="audit-pass-badge">✓ AUDIT QC PASS</span>
+          <span id="modalGalleryAuditNote">${first.auditNote}</span>
+        </div>
+        <div class="modal-gallery-thumbs" role="tablist" aria-label="Pilih Sampel Flyer">
+          ${thumbsHtml}
         </div>
       </div>
     `;
@@ -357,6 +393,33 @@ function openProjectModal(projectId) {
 
         if (captionTitle) captionTitle.textContent = selected.title;
         if (captionMeta) captionMeta.textContent = selected.meta;
+      });
+    });
+  }
+
+  if (hasGallery) {
+    const imgEl = document.getElementById('modalGalleryImage');
+    const fullLinkEl = document.getElementById('modalGalleryFullLink');
+    const titleEl = document.getElementById('modalGalleryTitle');
+    const metaEl = document.getElementById('modalGalleryMeta');
+    const auditEl = document.getElementById('modalGalleryAuditNote');
+    const thumbBtns = body.querySelectorAll('.modal-gallery-thumb-btn');
+
+    thumbBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.getAttribute('data-gallery-index'));
+        const selected = project.gallery[idx];
+        if (!selected || !imgEl) return;
+
+        thumbBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        imgEl.setAttribute('src', selected.src);
+        imgEl.setAttribute('alt', selected.title);
+        if (fullLinkEl) fullLinkEl.setAttribute('href', selected.src);
+        if (titleEl) titleEl.textContent = selected.title;
+        if (metaEl) metaEl.textContent = selected.meta;
+        if (auditEl) auditEl.textContent = selected.auditNote;
       });
     });
   }
